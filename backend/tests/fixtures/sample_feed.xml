@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Sample Conflict News</title>
+    <link>https://example.com</link>
+    <item>
+      <title>Strikes reported near Kharkiv overnight</title>
+      <link>https://example.com/news/2</link>
+      <guid>https://example.com/news/2</guid>
+      <pubDate>Wed, 01 Jul 2026 10:30:00 GMT</pubDate>
+      <description><![CDATA[<p>Local authorities reported <b>several explosions</b> in the region.</p>]]></description>
+    </item>
+    <item>
+      <title>Analysis: supply lines under pressure</title>
+      <link>https://example.com/news/1</link>
+      <guid>https://example.com/news/1</guid>
+      <pubDate>Tue, 30 Jun 2026 08:00:00 GMT</pubDate>
+      <description><![CDATA[Analysis: supply lines under pressure — a detailed look at logistics.]]></description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+npm-debug.log*
+
+# Env / secrets
+.env
+*.session
+*.session-journal
+
+# Data
+pgdata/
+telegram-sessions/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
